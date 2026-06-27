@@ -29,7 +29,7 @@ function App() {
       
 
       try {
-        const res = await axios.post("https://voice-assistant-1-l5i0.onrender.coml", {
+        const res = await axios.post("https://voice-assistant-1-l5i0.onrender.com/tell", {
           question: text,
         });
 
